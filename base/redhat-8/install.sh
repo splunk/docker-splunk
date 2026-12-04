@@ -63,7 +63,7 @@ ln -sf /usr/bin/pip${PY_SHORT} /usr/bin/pip3
 # Install splunk-ansible dependencies
 cd /
 /usr/bin/python3 -m pip install --upgrade pip
-pip -q --no-cache-dir install --upgrade requests_unixsocket requests six wheel Mako urllib3 certifi jmespath future avro cryptography lxml protobuf setuptools ansible~=11.0
+pip -q --no-cache-dir install --upgrade requests_unixsocket requests six wheel Mako urllib3 certifi jmespath future avro cryptography lxml protobuf setuptools ansible
 rm -rf /usr/lib/python${PY_SHORT}/site-packages/ansible_collections/{grafana,community/digitalocean}
 
 # Remove tests packaged in python libs
